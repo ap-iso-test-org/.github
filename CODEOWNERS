@@ -1,0 +1,10 @@
+# Org-wide profile and defaults.
+# Sensitive files require explicit review.
+
+* @AdamNone
+
+# Org profile content
+profile/README.md   @AdamNone
+
+# Security policy applied org-wide
+SECURITY.md         @AdamNone
